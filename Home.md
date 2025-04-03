@@ -1,5 +1,3 @@
-Welcome to the Railway-Booking-Application-System wiki!
-
 # Railway-Booking-Application-System:
 
 * The Railway Booking Management System is a Spring Boot-based application designed to manage railway ticket booking and services efficiently using API. 
